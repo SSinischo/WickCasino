@@ -1,0 +1,11 @@
+// AWS Amplify Gen 3 settings for the "casino" app (us-east-2), serving casino.sinischo.com.
+// This is a plain static site: nothing to install or build. deploy.sh publishes the app files under public/ in the
+// GitHub repo (SSinischo/WickCasino), next to this file, and Amplify serves that folder as-is.
+{
+  "name": "casino",
+  "deploy": {
+    "install": "true",
+    "build": "true",
+    "output_directory": "public"
+  }
+}
