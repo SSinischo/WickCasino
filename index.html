@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Casino">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="theme-color" content="#0b0f14">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <title>The Wick Casino</title>
+  <meta name="description" content="Casino game simulator with live, mathematically exact odds, configurable rules, custom decks, dice and wheels, strategy advice and bankroll tracking.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23f4c25b'/%3E%3Ctext x='32' y='43' font-size='32' text-anchor='middle' font-family='Arial' font-weight='bold' fill='%23222'%3E%E2%99%A0%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/games.css">
+  <link rel="stylesheet" href="css/mobile.css">
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <button class="icon-btn nav-toggle" id="nav-toggle" title="Collapse or expand navigation sidebar" aria-label="Toggle navigation">☰</button>
+      <div class="brand"><div class="brand-logo">♠</div><div>The Wick<small>Casino · Odds Lab</small></div></div>
+      <div class="hist-strip" id="hist-strip"></div>
+      <div class="wallet-box">
+        <div class="wb-item"><span class="wb-label">Balance</span><span class="wb-value bal" id="wb-balance">$0</span></div>
+        <div class="wb-item"><span class="wb-label">Session <button class="wb-reset" id="wb-session-reset" title="Start a new session: reset the session result and the games’ session tallies">↺</button></span><span class="wb-value" id="wb-session">$0</span></div>
+        <div class="wb-item"><span class="wb-label">All-time</span><span class="wb-value" id="wb-alltime">$0</span></div>
+        <button class="btn sm primary" id="wb-add" title="Add play money">+ Funds</button>
+      </div>
+      <button class="icon-btn" id="fs-toggle" title="Full screen" hidden>⛶</button>
+      <button class="icon-btn" id="sound-toggle" title="Toggle sound">🔊</button>
+    </header>
+    <nav class="sidebar" id="nav"></nav>
+    <main id="main"></main>
+  </div>
+
+  <script src="js/mobile.js"></script>
+  <script src="js/util.js"></script>
+  <script src="js/cards.js"></script>
+  <script src="js/elements.js"></script>
+  <script src="js/handeval.js"></script>
+  <script src="js/wallet.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/rig.js"></script>
+  <script src="js/games/blackjack.js"></script>
+  <script src="js/games/baccarat.js"></script>
+  <script src="js/games/threecard.js"></script>
+  <script src="js/games/uth.js"></script>
+  <script src="js/games/craps.js"></script>
+  <script src="js/games/roulette.js"></script>
+  <script src="js/games/videopoker.js"></script>
+  <script src="js/games/holdem-engine.js"></script>
+  <script src="js/games/holdem-learn.js"></script>
+  <script src="js/games/holdem.js"></script>
+  <script src="js/preflop-odds.js"></script>
+  <script src="js/pokerlab.js"></script>
+  <script src="js/workshop.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
